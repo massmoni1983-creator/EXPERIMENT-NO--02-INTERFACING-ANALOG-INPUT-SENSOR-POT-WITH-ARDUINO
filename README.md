@@ -1,4 +1,4 @@
-# EXPERIMENT-NO--02-INTERFACING-ANALOG-INPUT-SENSOR-POT-WITH-ARDUINO
+# EXP-2-EXPERIMENT-NO--02-INTERFACING-ANALOG-INPUT-SENSOR-POT-WITH-ARDUINO
 # AIM:  To interface a Analog  input (angular displacement sensor POT) and scale the values up on change in the input.
 
 # NAME: MURUGA.S
